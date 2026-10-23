@@ -1,28 +1,28 @@
 {
-  "date": "2026-09-08",
+  "date": "2026-10-18",
   "venue": "predict",
-  "note": "free sample (lite): one real unmodified UTC day (2026-09-08), laid out exactly as the paid archive is",
+  "note": "free sample (lite): one real unmodified UTC day (2026-10-18), laid out exactly as the paid archive is",
   "bundle": {
     "name": "predict-fun-lite-data-samples.tar.gz",
     "topLevelDir": "predict-fun-lite-data-samples",
-    "bytes": 39620859,
-    "sha256": "66dbd70f4a1142f2e2ebd4fea1ea6d43e004bcb685f8fd5e4d8901f6ff26fed7",
+    "bytes": 41785514,
+    "sha256": "ea9d224e392ad34f23aee7e3008459c366b779300ff6e2662d50a1790b77b25e",
     "url": "https://github.com/outcometick/predict-fun-lite-data-samples/releases/latest/download/predict-fun-lite-data-samples.tar.gz"
   },
   "files": [
     {
-      "path": "data/predict-fun/orderbook/BTC-5M/BTC-5M-predict-orderbook-2026-09-08.jsonl.gz",
-      "name": "BTC-5M-predict-orderbook-2026-09-08.jsonl.gz",
-      "rows": 478603,
-      "bytes": 39643207,
-      "sha256": "02e52cf08d4cd3ce7deae9653e72ab2d864d98bdae37cf39b2015e2610ad3824"
+      "path": "data/predict-fun/orderbook/BTC-5M/BTC-5M-predict-orderbook-2026-10-18.jsonl.gz",
+      "name": "BTC-5M-predict-orderbook-2026-10-18.jsonl.gz",
+      "rows": 519724,
+      "bytes": 41980347,
+      "sha256": "49cad409d1101d8c7a09a85e3a88adc8f41da90eb8043cf363eabe7aa217c184"
     },
     {
-      "path": "data/predict-fun/markets/predict-markets-2026-09-08.jsonl.gz",
-      "name": "predict-markets-2026-09-08.jsonl.gz",
+      "path": "data/predict-fun/markets/predict-markets-2026-10-18.jsonl.gz",
+      "name": "predict-markets-2026-10-18.jsonl.gz",
       "rows": 1245,
-      "bytes": 71275,
-      "sha256": "09d92d2acf39fc4da5414d3ac72f9eeafd0a13c45417ec4fbbeccf7821c4d1c9"
+      "bytes": 71140,
+      "sha256": "4d894011eefd01eb8a58fb8a1db7ae03cd1eb5a1efd3e2c496bbf0579644e367"
     }
   ]
 }

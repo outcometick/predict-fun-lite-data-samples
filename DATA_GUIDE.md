@@ -36,11 +36,12 @@ with `recv_ms <= t`.
 Throttling (disclosed), which changed and matters if you span the date:
 
 - through 2026-08-24: kept at most 1 snapshot per market per second
-- **from 2026-08-25: no throttling at all**
+- **from 2026-08-25: no throttling at all — every snapshot the upstream pushed
+  is archived**
 
 The earlier throttle dropped a large majority of upstream snapshots, so a day
-from 2026-08-25 onward carries roughly seven times the book detail of an earlier
-one. Compare for yourself: the sample day holds 478,603 snapshots for BTC-5M
+from 2026-08-25 onward carries several times the book detail of an earlier
+one. Compare for yourself: the sample day holds 519,724 snapshots for BTC-5M
 where 2026-07-24 held 68,398.
 
 ## predict-markets-<date>.jsonl.gz — market metadata and settlement outcome
